@@ -1,0 +1,84 @@
+.container{
+	display:flex;
+}
+
+.item1{
+height:160px;
+width:250px;
+background-color:white;
+font-size:12px;
+padding:20px;
+
+}
+h5{
+	color:black;
+	font-size:35px;
+	
+}
+
+.item2{
+height:160px;
+width:650px;
+background-color:white;
+font-size:18px;
+font-size:25px;
+
+}
+.item3{
+height:160px;
+width:250px;
+background-color:white;
+font-size:18px;
+
+
+}
+ul{
+	
+	list-style:none;
+	justify-content:center;
+	margin:9px;
+	padding:12px;
+}
+
+a{
+	text-decoration:none;
+}
+	
+li{
+	display:inline;
+	margin-right:40px;
+	
+}
+nav{
+	display:flex;
+	justify-content:center;
+	background-color:white;
+	
+}
+p{
+	font-size:18px;
+}
+.item5{
+height:160px;
+width:1100px;
+background-color:white;
+font-size:18px;
+
+
+}
+.item4{
+height:60px;
+width:800px;
+background-color:white;
+font-size:18px;
+
+}
+.item6{
+height:60px;
+width:1100px;
+background-color:white;
+font-size:18px;
+
+}
+
+	

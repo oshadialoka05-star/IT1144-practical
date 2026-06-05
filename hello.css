@@ -1,0 +1,70 @@
+
+
+.container{
+	display:flex;
+
+	
+}
+
+	
+
+	
+}
+.item{
+	background-color:pink;
+	height:60px;
+	width:180px;
+	
+	
+}
+	
+.item1{
+	display:flex;
+	background-color:pink;
+	height:100px;
+	width:1280px;
+	font-size:39px;
+	text-align:center;
+	padding:5px;
+	border:7px;
+	
+   
+	
+}
+.item2{
+	display:flex;
+	background-color:white;
+	height:60px;
+	width:700px;
+    justify-content:right;
+   
+}
+nav{
+	background-color:grey;
+	font-size:17px;
+    text-align:center;
+    
+	border-radius:10px;
+	
+	
+}
+a{
+	text-decoration:none;
+	color:black;
+	
+}
+a:hover{
+	background-color:green;
+	color:white;
+}
+li{
+	display:inline;
+	margin:8px;
+	
+}
+.item4{
+	background-color:white;
+	height:300px;
+	width:410px;
+}
+
